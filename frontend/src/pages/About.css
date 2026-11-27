@@ -1,0 +1,49 @@
+.about-page{
+    padding: 50px;
+    background-color: #faf7f2;
+}
+.about-hero{
+    background-color: #3b2923;
+    padding: 50px 20px;
+    color: #faf7f2;
+    text-align: center;
+}
+.about-hero h1{
+    margin-bottom: 10px;
+    font-size: 42px;
+    color: bisque;
+}
+
+.about-hero p{
+    padding-top: 20px;
+    font-size: 20px;
+}
+.about-content{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+}
+.about-image{
+    flex: 1;
+}
+
+.about-image img{
+    border-radius: 20px;
+}
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #3b2923;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #6b5b50;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
